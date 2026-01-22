@@ -6,4 +6,6 @@
 
 ##Sekcja 3
 
-zmiana w gałęzi test 
+zmiana w gałęzi test
+
+zmiana w gałęzi feature  
