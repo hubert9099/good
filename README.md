@@ -1,7 +1,7 @@
 #zdanie git
 
 ##Sekcja 1
-
+pada snieg
 ##Sekcja 2
 pies ma bude
 ##Sekcja 3
