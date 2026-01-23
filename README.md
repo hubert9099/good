@@ -8,5 +8,5 @@ kokos
 zmiana w gałęzi test
 zmiana w gałęzi feature 
 ##Sekcja 4
-zadanie1 
+zadanie master 
 
