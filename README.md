@@ -6,5 +6,7 @@ pada snieg
 kokos
 ##Sekcja 3
 zmiana w gałęzi test
-zmiana w gałęzi feature  
+zmiana w gałęzi feature 
+##Sekcja 4
+zadanie1 
 
